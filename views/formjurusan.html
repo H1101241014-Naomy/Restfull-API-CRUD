@@ -1,0 +1,13 @@
+<h2 class="text-xl font-bold mb-4">Form Jurusan</h2>
+<form action="{{action}}" method="POST" class="bg-white p-6 rounded shadow-md max-w-lg">
+    <div class="mb-4">
+        <label class="block text-gray-700 font-medium mb-2">Nama Jurusan</label>
+        <input type="text" name="nama_jurusan" value="{{nama_jurusan}}" class="w-full border p-2 rounded focus:outline-blue-500" required>
+    </div>
+    <div class="flex gap-2">
+        <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+            Simpan
+        </button>
+        <a href="/jurusan" class="bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600">Batal</a>
+    </div>
+</form>
